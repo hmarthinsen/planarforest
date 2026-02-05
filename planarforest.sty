@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{planarforest}[2014/03/18 Draw planar forests using TikZ and PythonTeX]
+\ProvidesPackage{planarforest}[2026/01/16 Draw planar forests using TikZ and PythonTeX]
 \RequirePackage{tikz}
 \RequirePackage{pythontex}
 
@@ -11,19 +11,34 @@
 % You should have received a copy of the GNU General Public License along with planarforest.
 % If not, see <http://www.gnu.org/licenses/>.
 
-\tikzstyle planar forest=[scale=0.17, sibling distance=0, level distance=0, semithick]
-\tikzstyle planar forest node=[scale=0.28, shape=circle, semithick, draw]
+\tikzstyle planar forest default=[scale=0.17, baseline=0mm, sibling distance=0, level distance=0, semithick]
+\tikzstyle planar forest=[]
+\tikzstyle planar forest node=[scale=0.28, shape=circle, semithick, solid, draw]
+\tikzstyle planar forest node label=[scale=0.6, inner sep=1, shape=circle, semithick, draw]
+
+\tikzstyle planar forest node square=[scale=0.35, shape=rectangle, semithick, draw]
+\tikzstyle planar forest node square label=[scale=0.6, inner sep=2, shape=rectangle, semithick, draw]
 
 % Default colors
 \tikzstyle b=[style=planar forest node, fill=black]
+\tikzstyle bl=[style=planar forest node label, fill=black]
+
 \tikzstyle w=[style=planar forest node, fill=white]
+\tikzstyle wl=[style=planar forest node label, fill=white]
+
+\tikzstyle s=[style=planar forest node square, fill=white]
+\tikzstyle sl=[style=planar forest node square label, fill=white]
+
+\tikzstyle .=[scale=0.17, inner sep=0]
+\tikzstyle .l=[scale=0.6, shape=rectangle, inner sep=0, fill=white]
+\tikzstyle !l=[scale=0.6, inner sep=0, outer sep=1]
 
 \begin{pycode}
 import planarforest as pf
 \end{pycode}
 
-\newcommand{\forest}[1]{\py{pf.generate_forest("#1")}}
+\newcommand{\forest}[2][]{\py{pf.generate_forest("#2", tikz_options="#1")}}
 
-\newcommand{\newnodecolor}[2]{\tikzstyle #1=[style=planar forest node, fill=#2]}
+\newcommand{\newnodecolor}[2]{\tikzstyle #1=[style=planar forest node, fill=#2]\tikzstyle #1l=[style=planar forest node label, fill=#2]}
 
 \endinput

@@ -8,7 +8,7 @@
 \begin{document}
 \title{Test of planarforest package}
 \author{Håkon Marthinsen}
-\date{March 18, 2014}
+\date{January 16, 2026}
 \maketitle
 
 \newnodecolor{r}{red}
@@ -33,34 +33,36 @@ Additionaly:
 \end{itemize}
 
 
-\section*{Colors}
+\subsection*{Colors}
 \forest{b[w,r]}
 
 
-\section*{Planar trees of order 1--6}
+\subsection*{Planar trees of order 1--6}
 \begin{tabular}{ll}
 	1 node  & \forest{b} \\
 	2 nodes & \forest{b[b]} \\
 	3 nodes & \forest{b[b[b]]} \forest{b[b,b]} \\
 	4 nodes & \forest{b[b[b[b]]]} \forest{b[b[b,b]]} \forest{b[b,b[b]]} \forest{b[b[b],b]} \forest{b[b,b,b]} \\
 	5 nodes & \forest{b[b[b[b[b]]]]} \forest{b[b[b[b,b]]]} \forest{b[b[b,b[b]]]} \forest{b[b[b[b],b]]} \forest{b[b,b[b[b]]]} \forest{b[b[b[b]],b]} \forest{b[b[b,b,b]]} \forest{b[b,b[b,b]]}  \forest{b[b[b,b],b]} \forest{b[b[b],b[b]]} \forest{b[b,b,b[b]]} \forest{b[b,b[b],b]} \forest{b[b[b],b,b]} \forest{b[b,b,b,b]} \\
-	6 nodes & \forest{b[b[b[b[b[b]]]]]} \forest{b[b[b[b[b,b]]]]} \forest{b[b[b[b,b[b]]]]} \forest{b[b[b[b[b],b]]]} \forest{b[b[b,b[b[b]]]]} \forest{b[b[b[b[b]],b]]} \forest{b[b,b[b[b[b]]]]} \forest{b[b[b[b[b]]],b]} \forest{b[b[b[b,b,b]]]} \forest{b[b[b,b[b,b]]]} \forest{b[b[b[b,b],b]]} \forest{b[b,b[b[b,b]]]} \forest{b[b[b[b,b]],b]} \forest{b[b[b[b],b[b]]]} \forest{b[b[b,b,b[b]]]} \forest{b[b[b,b[b],b]]} \forest{b[b[b[b],b,b]]} \forest{b[b,b[b,b[b]]]} \forest{b[b[b,b[b]],b]} \forest{b[b,b[b[b],b]]} \forest{b[b[b[b],b],b]} \forest{b[b[b],b[b[b]]]} \forest{b[b[b[b]],b[b]} \forest{b[b,b,b[b[b]]]}  \forest{b[b,b[b[b]],b]} \forest{b[b[b[b]],b,b]} \\
-	        & \forest{b[b[b,b],b,b]} \forest{b[b,b[b,b],b]} \forest{b[b,b,b[b,b]]} \forest{b[b[b,b,b,b]]} \forest{b[b,b[b,b,b]]} \forest{b[b[b,b,b],b]} \forest{b[b[b],b[b,b]]} \forest{b[b[b,b],b[b]} \forest{b[b,b[b],b[b]]} \forest{b[b[b],b,b[b]]} \forest{b[b[b],b[b],b]} \forest{b[b[b],b,b,b]} \forest{b[b,b[b],b,b]} \forest{b[b,b,b[b],b]} \forest{b[b,b,b,b[b]]} \forest{b[b,b,b,b,b]} \\
+	6 nodes & \forest{b[b[b[b[b[b]]]]]} \forest{b[b[b[b[b,b]]]]} \forest{b[b[b[b,b[b]]]]} \forest{b[b[b[b[b],b]]]} \forest{b[b[b,b[b[b]]]]} \forest{b[b[b[b[b]],b]]} \forest{b[b,b[b[b[b]]]]} \forest{b[b[b[b[b]]],b]} \forest{b[b[b[b,b,b]]]} \forest{b[b[b,b[b,b]]]} \forest{b[b[b[b,b],b]]} \forest{b[b,b[b[b,b]]]} \forest{b[b[b[b,b]],b]} \forest{b[b[b[b],b[b]]]} \forest{b[b[b,b,b[b]]]} \forest{b[b[b,b[b],b]]} \forest{b[b[b[b],b,b]]} \forest{b[b,b[b,b[b]]]} \\
+            & \forest{b[b[b,b[b]],b]} \forest{b[b,b[b[b],b]]} \forest{b[b[b[b],b],b]} \forest{b[b[b],b[b[b]]]} \forest{b[b[b[b]],b[b]} \forest{b[b,b,b[b[b]]]}  \forest{b[b,b[b[b]],b]} \forest{b[b[b[b]],b,b]} \forest{b[b[b,b],b,b]} \forest{b[b,b[b,b],b]} \forest{b[b,b,b[b,b]]} \forest{b[b[b,b,b,b]]} \forest{b[b,b[b,b,b]]} \forest{b[b[b,b,b],b]} \forest{b[b[b],b[b,b]]} \\
+	        & \forest{b[b[b,b],b[b]} \forest{b[b,b[b],b[b]]} \forest{b[b[b],b,b[b]]} \forest{b[b[b],b[b],b]} \forest{b[b[b],b,b,b]} \forest{b[b,b[b],b,b]} \forest{b[b,b,b[b],b]} \forest{b[b,b,b,b[b]]} \forest{b[b,b,b,b,b]} \\
 \end{tabular}
 
 
-\section*{Planar forests of order 1--6}
+\subsection*{Planar forests of order 1--6}
 \begin{tabular}{ll}
 	1 node  & \forest{b} \\
 	2 nodes & \forest{b[b]} \forest{b,b} \\
 	3 nodes & \forest{b[b[b]]} \forest{b[b,b]} \forest{b,b[b]} \forest{b[b],b} \forest{b,b,b} \\
 	4 nodes & \forest{b[b[b[b]]]} \forest{b[b[b,b]]} \forest{b[b,b[b]]} \forest{b[b[b],b]} \forest{b,b[b[b]]} \forest{b[b[b]],b} \forest{b[b,b,b]} \forest{b,b[b,b]}  \forest{b[b,b],b} \forest{b[b],b[b]} \forest{b,b,b[b]} \forest{b,b[b],b} \forest{b[b],b,b} \forest{b,b,b,b} \\
-	5 nodes & \forest{b[b[b[b[b]]]]} \forest{b[b[b[b,b]]]} \forest{b[b[b,b[b]]]} \forest{b[b[b[b],b]]} \forest{b[b,b[b[b]]]} \forest{b[b[b[b]],b]} \forest{b,b[b[b[b]]]} \forest{b[b[b[b]]],b} \forest{b[b[b,b,b]]} \forest{b[b,b[b,b]]} \forest{b[b[b,b],b]} \forest{b,b[b[b,b]]} \forest{b[b[b,b]],b} \forest{b[b[b],b[b]]} \forest{b[b,b,b[b]]} \forest{b[b,b[b],b]} \forest{b[b[b],b,b]} \forest{b,b[b,b[b]]} \forest{b[b,b[b]],b} \forest{b,b[b[b],b]} \forest{b[b[b],b],b} \forest{b[b],b[b[b]]} \forest{b[b[b]],b[b} \forest{b,b,b[b[b]]}  \forest{b,b[b[b]],b} \forest{b[b[b]],b,b} \\
-	        & \forest{b[b,b],b,b} \forest{b,b[b,b],b} \forest{b,b,b[b,b]} \forest{b[b,b,b,b]} \forest{b,b[b,b,b]} \forest{b[b,b,b],b} \forest{b[b],b[b,b]} \forest{b[b,b],b[b} \forest{b,b[b],b[b]} \forest{b[b],b,b[b]} \forest{b[b],b[b],b} \forest{b[b],b,b,b} \forest{b,b[b],b,b} \forest{b,b,b[b],b} \forest{b,b,b,b[b]} \forest{b,b,b,b,b} \\
+	5 nodes & \forest{b[b[b[b[b]]]]} \forest{b[b[b[b,b]]]} \forest{b[b[b,b[b]]]} \forest{b[b[b[b],b]]} \forest{b[b,b[b[b]]]} \forest{b[b[b[b]],b]} \forest{b,b[b[b[b]]]} \forest{b[b[b[b]]],b} \forest{b[b[b,b,b]]} \forest{b[b,b[b,b]]} \forest{b[b[b,b],b]} \forest{b,b[b[b,b]]} \forest{b[b[b,b]],b} \forest{b[b[b],b[b]]} \forest{b[b,b,b[b]]} \forest{b[b,b[b],b]} \forest{b[b[b],b,b]} \forest{b,b[b,b[b]]} \\
+            & \forest{b[b,b[b]],b} \forest{b,b[b[b],b]} \forest{b[b[b],b],b} \forest{b[b],b[b[b]]} \forest{b[b[b]],b[b} \forest{b,b,b[b[b]]}  \forest{b,b[b[b]],b} \forest{b[b[b]],b,b} \forest{b[b,b],b,b} \forest{b,b[b,b],b} \forest{b,b,b[b,b]} \forest{b[b,b,b,b]} \forest{b,b[b,b,b]} \forest{b[b,b,b],b} \forest{b[b],b[b,b]} \\
+	        & \forest{b[b,b],b[b} \forest{b,b[b],b[b]} \forest{b[b],b,b[b]} \forest{b[b],b[b],b} \forest{b[b],b,b,b} \forest{b,b[b],b,b} \forest{b,b,b[b],b} \forest{b,b,b,b[b]} \forest{b,b,b,b,b} \\
 \end{tabular}
 
 
-\section*{Difficult forests}
+\subsection*{Difficult forests}
 \forest{b,b,b[b,b[b,b,b]],b,b[b,b,b[b,b]],b[b]} \forest{b[b,b],b,b,b[b],b[b,b]} \forest{b[b,b],b,b,b[b,b],b[b]} \forest{r,b[b,b,b[b,b[b,b,b]],b,b[b,b,b[b,b[b,b,b[b,b[b,b,b]],b,b[b,b,b[b,b]],b[b]]]],b[b[r,r,b[b,b[b,b,b]],b,b[b,b,b[b,b]],b[b]]]],b[b,b[b,b,b]],b,b[b,b,b[b,b]],b[b]}
 \forest{b[b,b,b],b,b[b,b,b]}
 \forest{b[b[b,b,b],b,b[b,b,b]]}
@@ -69,7 +71,340 @@ Additionaly:
 \medskip
 
 \noindent
-\forest{w[b[b[b[b[b,b],b[b,b]],b[b[b,b],b[b,b]]],b[b[b[b,b],b[b,b]],b[b[b,b],b[b,b]]]],b,b[b,b,b,b],b[b[b[b[b,b],b[b,b]],b[b[b,b],b[b,b]]],b[b[b[b,b],b[b,b]],b[b[b,b],b[b,b]]]]]]}
+\forest{w[b[b[b[b[b,b],b[b,b]],b[b[b,b],b[b,b]]],b[b[b[b,b],b[b,b]],b[b[b,b],b[b,b]]]],b,b[b,b,b,b],b[b[b[b[b,b],b[b,b]],b[b[b,b],b[b,b]]],b[b[b[b,b],b[b,b]],b[b[b,b],b[b,b]]]]]}
+
+
+
+
+
+\section*{Extended functionality}
+
+This section documents extensions to the original \texttt{planarforest} package introduced by Håkon Marthinsen (2014). The features and examples below were added by Eugen Bronasco in 2026.
+
+The new features presented in this section work better on forests which are scaled up. This can be done by redefining the tikzstyle called \texttt{planar forests} like so,
+
+\begin{verbatim}
+\tikzstyle planar forest=[scale=4]
+\end{verbatim}
+
+This is what we will do in the examples below.
+
+
+\tikzstyle planar forest=[scale=4]
+
+\subsection*{Node labels}
+
+There are two kinds of node labels: inner and outer. You can see both kinds exemplified blow:
+\begin{center}
+    \forest{b[w,w1,w_1,w_1@90,r,r1,r_1,r_1@45]}
+\end{center}
+
+\begin{verbatim}
+\forest{b[w,w1,w_1,w_1@90,r,r1,r_1,r_1@45]}
+\end{verbatim}
+
+
+
+
+
+
+\subsubsection*{Colors and inner labels}
+
+A node color and inner label is specified using the following syntax:
+\begin{center}
+        \verb!c<inner label>!
+\end{center}
+where the first character \texttt{c} represents a color and the rest of the string is the inner label. There are the following colors by default:
+
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \texttt{.} & empty node \\
+        \hline
+        \texttt{b} & black node \\
+        \hline
+        \texttt{w} & white node \\
+        \hline
+        \texttt{s} & square white node \\
+        \hline
+    \end{tabular}
+\end{center}
+
+Some examples of inner labels:
+
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[.,.1,.2,.example,.$\\pi$]} & \verb!\forest{b[.,.1,.2,.example,.$\\pi$]}! \\
+        \hline
+        \forest{b[w,w1,w2,wexample,w$\\pi$]} & \verb!\forest{b[w,w1,w2,wexample,w$\\pi$]}! \\
+        \hline
+        \forest{b[s,s1,s2,sexample,s$\\pi$]} & \verb!\forest{b[s,s1,s2,sexample,s$\\pi$]}! \\
+        \hline
+    \end{tabular}
+\end{center}
+
+You can add a new color as follows,
+\begin{verbatim}
+\newnodecolor{r}{red}
+\end{verbatim}
+
+For example,
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[r,r1,r2,rexample,r$\\pi$]} & \verb!\forest{b[r,r1,r2,rexample,r$\\pi$]}! \\
+        \hline
+    \end{tabular}
+\end{center}
+
+
+
+
+
+
+\subsubsection*{Outer labels}
+
+The outer label of a node is specified using the following syntax:
+\begin{center}
+        \verb!c<il>[_<outer label>[@<outer label direction>]]!
+\end{center}
+where \texttt{<il>} stands for inner label and the square brackets mean that the enclosed string is optional. The outer label direction is specified in degrees with the degree zero being to the right of the node. For example,
+
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[b_x]} & \verb!\forest{b[b_x]}! \\
+        \hline
+        \forest{b[b_x@60]} & \verb!\forest{b[b_x@60]}! \\
+        \hline
+        \forest{b[b_x@120]} & \verb!\forest{b[b_x@120]}! \\
+        \hline
+        \forest{b[b_x@180]} & \verb!\forest{b[b_x@180]}! \\
+        \hline
+        \forest{b[b_x@240]} & \verb!\forest{b[b_x@240]}! \\
+        \hline
+        \forest{b[b_x@300]} & \verb!\forest{b[b_x@300]}! \\
+        \hline
+    \end{tabular}
+\end{center}
+
+Mathematical expressions are also allowed, for example,
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[b_$\\pi$@45]} & \verb!\forest{b[b_$\\pi$@60]}! \\
+        \hline
+    \end{tabular}
+\end{center}
+
+
+
+
+\subsection*{Edge styles and labels}
+
+The label and style of an edge is specified using the following syntax:
+\begin{center}
+        \verb!c<il>[-<edge style><label>[@<label position>]]!
+\end{center}
+where \texttt{<il>} stands for inner label and the square brackets mean that the enclosed string is optional. The edge style is specified using special non-alphabetic characters. The list of the special characters and the corresponding edge style can be seen below.
+
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \verb!^! & thick edge \\
+        \hline
+        \verb!=! & double edge \\
+        \hline
+        \verb.!. & ultra thick edge \\
+        \hline
+        \verb!.! & empty edge \\
+        \hline
+        \verb!:! & dotted edge \\
+        \hline
+        \verb!-! & dashed edge \\
+        \hline
+        \verb!~! & loosely dashed edge \\
+        \hline
+        \verb!<! & display arrow towards the parent \\
+        \hline
+        \verb!>! & display arrow towards the child \\
+        \hline
+    \end{tabular}
+\end{center}
+
+For example,
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[b]} & \verb!\forest{b[b]}! \\
+        \hline
+        \forest{b[b-^]} & \verb!\forest{b[b-^]}! \\
+        \hline
+        \forest{b[b-=]} & \verb!\forest{b[b-=]}! \\
+        \hline
+        \forest{b[b-!]} & \verb.\forest{b[b-!]}. \\
+        \hline
+        \forest{b[b-.]} & \verb!\forest{b[b-.]}! \\
+        \hline
+        \forest{b[b-:]} & \verb!\forest{b[b-:]}! \\
+        \hline
+        \forest{b[b--]} & \verb!\forest{b[b--]}! \\
+        \hline
+        \forest{b[b-~]} & \verb!\forest{b[b-~]}! \\
+        \hline
+        \forest{b[b-<]} & \verb!\forest{b[b-<]}! \\
+        \hline
+        \forest{b[b->]} & \verb!\forest{b[b->]}! \\
+        \hline
+    \end{tabular}
+\end{center}
+
+You can specify several edge styles at the same time in any order, for example,
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[b-<>=]} & \verb!\forest{b[b-<>=]}! \\
+        \hline
+    \end{tabular}
+\end{center}
+
+
+
+
+\subsubsection*{Labels}
+
+Edge label is any string which follows edge style options and starts with an alphabetic character or a space. For example,
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[b-example]} & \verb!\forest{b[b-example]}! \\
+        \hline
+        \forest{b[b-<>=example]} & \verb!\forest{b[b-<>=example]}! \\
+        \hline
+        \forest{b[b-<>= !]} & \verb.\forest{b[b-<>= !]}. \\
+        \hline
+    \end{tabular}
+\end{center}
+
+By default, the label is positioned to the right of the edge. This can be changed by adding \texttt{@l} at the end, for example,
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[b-example@l]} & \verb.\forest{b[b-example@l]}. \\
+        \hline
+    \end{tabular}
+\end{center}
+
+The edges are not always strictly vertical, especially when the parent node has a lot of children. In such cases, the label may intersect the edge. To avoid this, use \texttt{@R} and \texttt{@L} options. For example,
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \forest{b[b,b,b,b,b,b,b-x]} & \verb.\forest{b[b,b,b,b,b,b,b-x]}. \\
+        \hline
+        \forest{b[b,b,b,b,b,b,b-x@R]} & \verb.\forest{b[b,b,b,b,b,b,b-x@R]}. \\
+        \hline
+        \forest{b[b,b,b,b,b,b,b-x@l]} & \verb.\forest{b[b,b,b,b,b,b,b-x@l]}. \\
+        \hline
+        \forest{b[b,b,b,b,b,b,b-x@L]} & \verb.\forest{b[b,b,b,b,b,b,b-x@L]}. \\
+        \hline
+    \end{tabular}
+\end{center}
+
+
+
+
+\subsection*{Subforest types}
+
+It is sometimes necessary to draw forests which are not \emph{forests} in the strict sense. For example, aromatic forests are forests which can have connected components with cycles and horizontal double edges (called \emph{stolons}). For example,
+\begin{center}
+    \forest{(b,b[b]),b} \,, \quad \forest{b=b[b],b}
+\end{center}
+
+\begin{verbatim}
+\forest{(b,b[b]),b}, \forest{b=b[b],b}
+\end{verbatim}
+
+Note that the new subforest types are specified by either enclosing the corresponding trees in parentheses \texttt{(...)} for cycles, or by separating them using the equal sign \texttt{=} for stolons.
+
+You can define your own subforest types by adding a new entry in the \texttt{subforest\_types} list in \texttt{planarforest.py} file and defining a subclass of \texttt{Node} responsible for drawing your custom subforest type. Read the source file \texttt{planarforest.py} to see the implementations of \texttt{Cycle} and \texttt{Stolon} as an example.
+
+
+\subsection*{Macros and defaults}
+
+Each node has a default configuration chosen whenever an optional parameter is not specified. For example, whenever a label is not indicated, it is assumed to be empty. Also, all edges are assumed to be undirected by default. The list of defaults can be found below.
+
+\begin{center}
+    \renewcommand{\arraystretch}{2}
+    \begin{tabular}{|c|c|}
+        \hline
+        \verb!color! & \verb!"b"! \\
+        \hline
+        \verb!inner_label! & \verb!""! \\
+        \hline
+        \verb!edge_type! & \verb!"solid"! \\
+        \hline
+        \verb!edge_color! & \verb!"black"! \\
+        \hline
+        \verb!edge_arrow_to! & \verb!""! \\
+        \hline
+        \verb!edge_arrow_from! & \verb!""! \\
+        \hline
+        \verb!edge_label! & \verb!""! \\
+        \hline
+        \verb!edge_label_side! & \verb!"right"! \\
+        \hline
+        \verb!outer_label! & \verb!""! \\
+        \hline
+        \verb!outer_label_direction! & \verb!0! \\
+        \hline
+    \end{tabular}
+\end{center}
+
+
+
+\subsubsection*{Changing defaults}
+
+A default value can be changed using the \texttt{pf.set\_default(key, value)} function called inside \texttt{pycode} environment provided by PythonTeX. For example,
+
+\begin{verbatim}
+\begin{pycode}
+pf.set_default("edge_arrow_to", "stealth")
+\end{pycode}
+\end{verbatim}
+
+\begin{pycode}
+pf.set_default("edge_arrow_to", "stealth")
+\end{pycode}
+
+results in all edges having stealth arrows pointing towards the child node by default, for example,
+\begin{center}
+    \forest{b[b,b[b]],b}
+\end{center}
+
+\begin{verbatim}
+\forest{b[b,b[b]],b}
+\end{verbatim}
+
+
+
+
+\subsubsection*{Adding macros}
+
+
+
+
 
 
 \section*{License}
