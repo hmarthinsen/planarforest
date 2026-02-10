@@ -32,17 +32,17 @@ Public License for more details.
 You should have received a copy of the GNU General Public License along
 with planarforest. If not, see <http://www.gnu.org/licenses/>.
 
-:Authors: Håkon Marthinsen (2014)
+:Author: Håkon Marthinsen (2014)
 :Extensions: Eugen Bronasco (2026)
 :Date: 2026-01-16
 :Version: 5
 :Contact: hakon.marthinsen@gmail.com
 
-Modifications and extensions:
-  Eugen Bronasco (2026)
+Modification and extensions:
+  Eugen Bronasco (2026-1-16)
     - Reimplemented parsing logic
     - Added support for edge styles and labels
-    - Added support for outer labels
+    - Added support for inner and outer node labels
     - Added Cycle and Stolon subforest types
     - Added support for macros and default settings
 """
@@ -167,7 +167,7 @@ class Node(object):
             "  {5} "
             "  edge from parent["
             "    {6}-{7},"
-            "    {8},"
+            "    solid, {8},"
             "    draw={9}"
             "  ] "
             "  node [!l,{10}] {{\\scriptsize{{{11}}}}} "
@@ -470,6 +470,9 @@ def parse_color_config(string):
 
     return color_config
 
+def is_alpha_or_space(c):
+    return c.isalpha() or c.isspace()
+
 def parse_edge_config(string):
     global edge_arrow_to_style, edge_arrow_from_style
 
@@ -479,7 +482,7 @@ def parse_edge_config(string):
     edge_config = {}
 
     options_end_at = string.find(
-        next( filter( str.isalpha, string), ' ')
+        next( filter( is_alpha_or_space, string), ' ')
         )
 
     if options_end_at == -1:

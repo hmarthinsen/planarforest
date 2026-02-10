@@ -84,13 +84,42 @@ This section documents extensions to the original \texttt{planarforest} package 
 The new features presented in this section work better on forests which are scaled up. This can be done by redefining the tikzstyle called \texttt{planar forests} like so,
 
 \begin{verbatim}
-\tikzstyle planar forest=[scale=4]
+\tikzstyle planar forest=[scale=3]
 \end{verbatim}
 
-This is what we will do in the examples below.
+\tikzstyle planar forest=[scale=3]
+
+This is what we do for the rest of the section. Note that you can also set TikZ options for a particular forest, for example,
+\begin{center}
+    \forest[scale=5]{b[b],b[b,b,b]}
+\end{center}
+
+\begin{verbatim}
+\forest[scale=5]{(b[b]),b[b,b,b]}
+\end{verbatim}
+
+The features described in this section allow you to produce the following forests if you ever need to:
+
+\begin{center}
+\forest{(b[b-.[w->]],b[b-- !@l[b-<>=]],b[b-.[w->]])} \,, \quad
+\forest{b[.-=[b-=[w--]]]=b[b-=[b-=[w--],w-:,b-=[w--]]]=b[.-=[b-=[w--]]]} \,, \quad
+\forest{b_4@270[.[.[wx_1@90,wy_2@90],.[wz_3@90]]]} \,, \quad
+\forest{b[b,b[r-<graft[r$\\times$-!]]]}
+\forest{(b[.[.$\\triangleright$]])}
+\end{center}
+
+\begin{verbatim}
+\forest{(b[b-.[w->]],b[b-- !@l[b-<>=]],b[b-.[w->]])}
+\forest{b[.-=[b-=[w--]]]=b[b-=[b-=[w--],w-:,b-=[w--]]]=b[.-=[b-=[w--]]]}
+\forest{b_4@270[.[.[wx_1@90,wy_2@90],.[wz_3@90]]]}
+\forest{b[b,b[r-<graft[r$\\times$-!]]]}
+\forest{(b[.[.$\\triangleright$]])}
+\end{verbatim}
+
+If you have the need to draw such forests often, you can define macros for the corresponding configurations. Macros are described in the last subsection of this section.
 
 
-\tikzstyle planar forest=[scale=4]
+
 
 \subsection*{Node labels}
 
@@ -137,11 +166,11 @@ Some examples of inner labels:
     \renewcommand{\arraystretch}{2}
     \begin{tabular}{|c|c|}
         \hline
-        \forest{b[.,.1,.2,.example,.$\\pi$]} & \verb!\forest{b[.,.1,.2,.example,.$\\pi$]}! \\
+        \forest{b[.,.1,.2,.test,.$\\pi$]} & \verb!\forest{b[.,.1,.2,.test,.$\\pi$]}! \\
         \hline
-        \forest{b[w,w1,w2,wexample,w$\\pi$]} & \verb!\forest{b[w,w1,w2,wexample,w$\\pi$]}! \\
+        \forest{b[w,w1,w2,wtest,w$\\pi$]} & \verb!\forest{b[w,w1,w2,wtest,w$\\pi$]}! \\
         \hline
-        \forest{b[s,s1,s2,sexample,s$\\pi$]} & \verb!\forest{b[s,s1,s2,sexample,s$\\pi$]}! \\
+        \forest{b[s,s1,s2,stest,s$\\pi$]} & \verb!\forest{b[s,s1,s2,stest,s$\\pi$]}! \\
         \hline
     \end{tabular}
 \end{center}
@@ -156,7 +185,7 @@ For example,
     \renewcommand{\arraystretch}{2}
     \begin{tabular}{|c|c|}
         \hline
-        \forest{b[r,r1,r2,rexample,r$\\pi$]} & \verb!\forest{b[r,r1,r2,rexample,r$\\pi$]}! \\
+        \forest{b[r,r1,r2,rtest,r$\\pi$]} & \verb!\forest{b[r,r1,r2,rtest,r$\\pi$]}! \\
         \hline
     \end{tabular}
 \end{center}
@@ -287,9 +316,9 @@ Edge label is any string which follows edge style options and starts with an alp
     \renewcommand{\arraystretch}{2}
     \begin{tabular}{|c|c|}
         \hline
-        \forest{b[b-example]} & \verb!\forest{b[b-example]}! \\
+        \forest{b[b-test]} & \verb!\forest{b[b-test]}! \\
         \hline
-        \forest{b[b-<>=example]} & \verb!\forest{b[b-<>=example]}! \\
+        \forest{b[b-<>=test]} & \verb!\forest{b[b-<>=test]}! \\
         \hline
         \forest{b[b-<>= !]} & \verb.\forest{b[b-<>= !]}. \\
         \hline
@@ -301,7 +330,7 @@ By default, the label is positioned to the right of the edge. This can be change
     \renewcommand{\arraystretch}{2}
     \begin{tabular}{|c|c|}
         \hline
-        \forest{b[b-example@l]} & \verb.\forest{b[b-example@l]}. \\
+        \forest{b[b-test@l]} & \verb.\forest{b[b-test@l]}. \\
         \hline
     \end{tabular}
 \end{center}
@@ -397,12 +426,51 @@ results in all edges having stealth arrows pointing towards the child node by de
 \forest{b[b,b[b]],b}
 \end{verbatim}
 
+You can restore the defaults by setting the value back to an empty string, for example,
+\begin{verbatim}
+\begin{pycode}
+pf.set_default("edge_arrow_to", "")
+\end{pycode}
+\end{verbatim}
+
+\begin{pycode}
+pf.set_default("edge_arrow_to", "")
+\end{pycode}
+
 
 
 
 \subsubsection*{Adding macros}
 
+It is easy to imagine that some configurations are used more often than others. To avoid repeating yourself, you can define macros using the \texttt{pf.add\_macro(name, config)} function called inside \texttt{pycode} environment provided by PythonTeX. For example,
 
+\begin{verbatim}
+\begin{pycode}
+pf.add_macro("x", ".$\\times$")
+\end{pycode}
+\end{verbatim}
+
+\begin{pycode}
+pf.add_macro("x", ".$\\times$")
+\end{pycode}
+
+Now you can use the macro \texttt{x} to create nodes with a multiplication sign as inner label, for example,
+\begin{center}
+    \forest{b[b,x[x]],b}
+\end{center}
+
+\begin{verbatim}
+\forest{b[b,x[x]],b}
+\end{verbatim}
+
+The macro name is always the first character of the node specification. You can combine macros with other options, for example,
+\begin{center}
+    \forest{b[b,x-<[x_test]],b}
+\end{center}
+
+\begin{verbatim}
+\forest{b[b,x-<[x_test]],b}
+\end{verbatim}
 
 
 
