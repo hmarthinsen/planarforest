@@ -5,7 +5,9 @@ Draw planar forests in [LaTeX](http://latex-project.org/) using [TikZ](http://ww
 
 <http://hakonmath.blogspot.no/2014/03/drawing-planar-forests-in-latex.html>
 
-for more information on the node placement algorithm. See `planarforest_test.pdf` for a demonstration of the package’s features.
+for more information on the node placement algorithm.
+
+See [`FeatureShowcase.pdf`](FeatureShowcase.pdf) for a demonstration of the package’s features.
 
 
 ## Compiling forests without PythonTeX
